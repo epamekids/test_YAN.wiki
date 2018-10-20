@@ -1,6 +1,6 @@
 <html>
 <body>
-<h1 style="font-family:arial;background-color:green;">Hello world</h1>
+<h3 style="font-family:arial;background-color:green;">Hello world</h3>
 </body>
 </html>
 
